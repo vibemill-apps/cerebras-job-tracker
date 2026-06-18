@@ -38,7 +38,7 @@ export default function DashboardPage() {
   const avgGpu = (totalGpu / jobs.length).toFixed(0);
 
   return (
-    <div className="min-h-screen bg-slate-850 text-slate-100 p-4 md:p-6 font-mono">
+    <div className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-6 font-mono">
       {/* Header */}
       <header className="flex items-center justify-between mb-6 border-b border-slate-700 pb-3">
         <div className="flex items-center gap-3">
